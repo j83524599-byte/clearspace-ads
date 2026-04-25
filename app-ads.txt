@@ -1,0 +1,5 @@
+# Meta Audience Network
+facebook.com, 1443712663896908, DIRECT, f08c47fec0942fa0
+
+# ironSource / Unity LevelPlay
+ironsource.com, 657235, DIRECT, 5106196a603976c3
